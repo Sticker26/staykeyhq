@@ -45,14 +45,14 @@
     },
     {
       "id": "guest-house-rules-signage-pack",
-      "status": "draft",
+      "status": "live",
       "category": "addon",
       "badge": "New Add-On",
       "title": "Guest House Rules & Signage Pack",
       "subtitle": "7 minimalist, low-ink frameable signs (US Letter PDF)",
       "description": "Frameable printable signs for Welcome & Wi-Fi, House Rules, Quiet Hours, Checkout Checklist, Thermostat & Comfort, Hot Tub & Pool Rules, and Emergency & Local Info.",
-      "price_usd": null,
-      "stripe_payment_link": "",
+      "price_usd": 15,
+      "stripe_payment_link": "https://buy.stripe.com/3cI4gBeo2cGvdNg2ly9EI02",
       "thank_you_page": "/thank-you-addon-signage.html",
       "includes": [
         "downloads/TurnoverPress_Guest_House_Rules_Signage_Pack.pdf"
@@ -61,14 +61,14 @@
     },
     {
       "id": "airbnb-pricing-calculator",
-      "status": "draft",
+      "status": "live",
       "category": "addon",
       "badge": "New Add-On",
       "title": "Airbnb Pricing & Profitability Calculator",
       "subtitle": "3-tab Google Sheet for break-even rates & occupancy modeling",
       "description": "Dynamic Google Sheet with Pricing Dashboard, 30%–90% Monthly Scenario Model, and editable Fixed & Per-Turn Costs tabs to model cleaning fee buffers and target net profit.",
-      "price_usd": null,
-      "stripe_payment_link": "",
+      "price_usd": 19,
+      "stripe_payment_link": "https://buy.stripe.com/cNi14pdjYeOD7oS5xK9EI03",
       "thank_you_page": "/thank-you-addon-calculator.html",
       "includes": [
         "https://docs.google.com/spreadsheets/d/1lqQtE53HzU02HiqwSpK6mrZlpIDeIG1FNhGm1TDR1_Q/copy"
@@ -77,14 +77,14 @@
     },
     {
       "id": "niche-property-packs",
-      "status": "draft",
+      "status": "live",
       "category": "addon",
       "badge": "New Add-On",
       "title": "Niche Property Turnover & Maintenance Packs",
       "subtitle": "Cabin, Beach & Hot Tub/Pool checklists + service logs",
       "description": "Three clipboard-ready specialty packs (7 low-ink pages) covering Cabin & Mountain, Beach & Coastal, and Hot Tub & Pool turnover checklists and seasonal/chemical logs.",
-      "price_usd": null,
-      "stripe_payment_link": "",
+      "price_usd": 19,
+      "stripe_payment_link": "https://buy.stripe.com/aFabJ3cfUgWLfVobW89EI04",
       "thank_you_page": "/thank-you-addon-niche-packs.html",
       "includes": [
         "downloads/TurnoverPress_Niche_Property_Packs.pdf"
