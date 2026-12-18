@@ -1,0 +1,95 @@
+{
+  "brand": "Turnover Press",
+  "tagline": "Host Checklists & Templates",
+  "preview_query_param": "preview=true",
+  "schema_version": "1.0",
+  "products": [
+    {
+      "id": "turnover-cleaner-system",
+      "status": "live",
+      "category": "core",
+      "badge": "Core Kit",
+      "title": "Turnover Cleaner System",
+      "subtitle": "Room-by-room checklists + English/Spanish cleaner cards",
+      "description": "Low-ink, print-ready turnover checklists and bilingual cleaner task cards designed for consistent, fast same-day turnovers.",
+      "price_usd": 25,
+      "stripe_payment_link": "https://buy.stripe.com/bJe5kFcfUgWL38C1hu9EI00",
+      "thank_you_page": "/thank-you-kit.html",
+      "includes": [
+        "downloads/TurnoverPress_Airbnb_Cleaner_Checklist.pdf",
+        "downloads/TurnoverPress_Bilingual_Cleaner_Cards.pdf"
+      ],
+      "sort_order": 1
+    },
+    {
+      "id": "complete-host-bundle",
+      "status": "live",
+      "category": "bundle",
+      "badge": "Best Value",
+      "title": "Complete 5-Product Host Bundle",
+      "subtitle": "Checklists, guest scripts, welcome book, audits & payout tracker",
+      "description": "Everything in the Turnover Cleaner System plus the Digital Welcome Book Template, Guest Message Scripts, STR Safety & Maintenance Audit, AirCover Dispute Pack, and Co-Host Payout & Restock Tracker Google Sheet.",
+      "price_usd": 79,
+      "stripe_payment_link": "https://buy.stripe.com/8x27sNgwadKz7oSf8k9EI01",
+      "thank_you_page": "/thank-you-bundle.html",
+      "includes": [
+        "downloads/TurnoverPress_Airbnb_Cleaner_Checklist.pdf",
+        "downloads/TurnoverPress_Bilingual_Cleaner_Cards.pdf",
+        "downloads/TurnoverPress_Digital_Welcome_Book_Template.pdf",
+        "downloads/TurnoverPress_Guest_Message_Scripts.pdf",
+        "downloads/TurnoverPress_STR_Safety_Maintenance_Audit.pdf",
+        "downloads/TurnoverPress_AirCover_Dispute_Pack.pdf",
+        "https://docs.google.com/spreadsheets/d/1HBR-xCyv5Vjj3qJ9rnblBtSIYbFWmX2C7TrEU-3piAA/copy"
+      ],
+      "sort_order": 2
+    },
+    {
+      "id": "guest-house-rules-signage-pack",
+      "status": "draft",
+      "category": "addon",
+      "badge": "New Add-On",
+      "title": "Guest House Rules & Signage Pack",
+      "subtitle": "7 minimalist, low-ink frameable signs (US Letter PDF)",
+      "description": "Frameable printable signs for Welcome & Wi-Fi, House Rules, Quiet Hours, Checkout Checklist, Thermostat & Comfort, Hot Tub & Pool Rules, and Emergency & Local Info.",
+      "price_usd": null,
+      "stripe_payment_link": "",
+      "thank_you_page": "/thank-you-addon-signage.html",
+      "includes": [
+        "downloads/TurnoverPress_Guest_House_Rules_Signage_Pack.pdf"
+      ],
+      "sort_order": 3
+    },
+    {
+      "id": "airbnb-pricing-calculator",
+      "status": "draft",
+      "category": "addon",
+      "badge": "New Add-On",
+      "title": "Airbnb Pricing & Profitability Calculator",
+      "subtitle": "3-tab Google Sheet for break-even rates & occupancy modeling",
+      "description": "Dynamic Google Sheet with Pricing Dashboard, 30%–90% Monthly Scenario Model, and editable Fixed & Per-Turn Costs tabs to model cleaning fee buffers and target net profit.",
+      "price_usd": null,
+      "stripe_payment_link": "",
+      "thank_you_page": "/thank-you-addon-calculator.html",
+      "includes": [
+        "https://docs.google.com/spreadsheets/d/1lqQtE53HzU02HiqwSpK6mrZlpIDeIG1FNhGm1TDR1_Q/copy"
+      ],
+      "sort_order": 4
+    },
+    {
+      "id": "niche-property-packs",
+      "status": "draft",
+      "category": "addon",
+      "badge": "New Add-On",
+      "title": "Niche Property Turnover & Maintenance Packs",
+      "subtitle": "Cabin, Beach & Hot Tub/Pool checklists + service logs",
+      "description": "Three clipboard-ready specialty packs (7 low-ink pages) covering Cabin & Mountain, Beach & Coastal, and Hot Tub & Pool turnover checklists and seasonal/chemical logs.",
+      "price_usd": null,
+      "stripe_payment_link": "",
+      "thank_you_page": "/thank-you-addon-niche-packs.html",
+      "includes": [
+        "downloads/TurnoverPress_Niche_Property_Packs.pdf"
+      ],
+      "sort_order": 5
+    }
+  ]
+}
